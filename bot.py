@@ -619,7 +619,7 @@ async def start(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
 
     bal = get_balance(user_id)
     text = (
-        "✨ <b>Edit Emoji Bot</b> ✨\n\n"
+        "✨ <b>YahiEmoji</b> ✨\n\n"
         f"Привет, {user.first_name}!\n\n"
         "🎨 Выбери категорию, отметь шаблоны (✅), затем «Далее».\n"
         f"📦 Максимум за раз: {MAX_SELECT}\n"
